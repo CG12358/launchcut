@@ -63,4 +63,4 @@ Then invoke `/launchcut` in any project workspace.
 
 ## License
 
-This repository (`SKILL.md` and `README.md`) is released under the [MIT License](LICENSE). Upstream tools and skills retain their own respective licenses.
+This repository (`SKILL.md` and `README.md`) is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE) — free for personal, educational, and non-commercial use only. Upstream tools and skills retain their own respective licenses.
