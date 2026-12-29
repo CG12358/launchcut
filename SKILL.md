@@ -1,6 +1,6 @@
 ---
 name: launchcut
-license: PolyForm Noncommercial 1.0.0 (free for noncommercial use; see LICENSE)
+license: CC-BY-NC-SA-4.0 (attribution required, noncommercial use only, share-alike; see LICENSE)
 description: >-
   Master launch-film director combining /brag (product inspection, commercial positioning, share copy),
   /onetake (true single-take HTML motion composition with 180° shutter blur and recorded CC0 audio),
